@@ -4,7 +4,7 @@
 
 ### Industrial Software · MES Developer · DIY Maker
 
-Building Digital Manufacturing & Smart Factory Solutions
+Building Digital Manufacturing & Smart Factory Solutions & AI Evolution
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=MES+Developer;Industrial+Automation;AI+Applications;Open+Source+Maker;Always+Building+Something+Interesting" />
 
